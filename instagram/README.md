@@ -86,15 +86,36 @@ Reklamsız, internetsiz, sakin. Yakında Google Play’de.
 #indiegame #mobilegame #fallingsand #sandbox #puzzlegame #indiedev #mobiloyun #türkoyun #ehtiyarsgame
 ```
 
-## Video
+## Video (Reels)
 
-Hareketli içerik en iyi telefondan çekilir: oyunu aç, Android’in ekran kaydını
-başlat, 15–20 saniye oyna. Glassgrain’de kumun parmağı takip etmesi, Lifetide’da
-bir mini oyun, Galaxy Paws’ta bir dalga. Dikey 1080×1920 kayıt Reels için
-olduğu gibi kullanılabilir.
+Glassgrain'in tanıtım videosu oyunun kendisinden kare kare çekilir, elle
+kurgulanmış bir şey yok: tüp devrilir, kum parmağın peşinden akar, sarı şerit
+duvardan duvara uzanıp silinir, kapanışta simge ve "Yakında Google Play'de".
+
+- `glassgrain/store/video/glassgrain-reel-tr.mp4` — Türkçe altyazılı, 19,5 sn, 1080×1920
+- `glassgrain/store/video/glassgrain-reel-en.mp4` — İngilizce altyazılı
+
+Yeniden üretmek: `glassgrain` klasöründe `node tools/record-reel.mjs tr` (ya da `en`).
+ffmpeg gerekir; yolu `FFMPEG` ortam değişkeniyle verilebilir.
+
+Video sessizdir. Instagram'da paylaşırken uygulamanın kendi müzik
+kütüphanesinden sakin bir parça eklemek erişimi artırır.
+
+Reels açıklaması (TR):
+
+```
+Blok yok. Kum senin elinde. 🏜️
+
+Cam tüpü devir, parmağını gezdir, kum peşinden gelsin. Aynı renk duvardan
+duvara uzanınca bütün şerit erir.
+
+Glassgrain — reklamsız, internetsiz, sakin. Yakında Google Play'de.
+
+#indiegame #mobilegame #fallingsand #satisfying #puzzlegame #indiedev #mobiloyun #türkoyun #ehtiyarsgame
+```
 
 ## Hesabı kim açacak
 
-Instagram hesabı açmak şartları kabul etmeyi ve telefon doğrulaması gerektiriyor;
-bunu senin yapman gerek. Hesap açıldıktan sonra gönderiler bu klasörden sırayla
-paylaşılabilir.
+Instagram kaydında şifre, doğum günü, koşulların kabulü (Gönder) ve
+e-postaya gelen kod sende; ad, kullanıcı adı, e-posta, profil ve gönderiler
+hazır. Hesap ehtiyarsgame@gmail.com ile, kişisel hesaptan ayrı açılır.
