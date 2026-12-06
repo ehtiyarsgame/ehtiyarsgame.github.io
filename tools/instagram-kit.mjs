@@ -63,7 +63,7 @@ const GAMES = [
   {
     id: 'glassgrain', name: 'Glassgrain', glow: '#8a5a2a', bg: '#120d0a',
     icon: svg(join(root, 'brand/games/glassgrain.svg')),
-    shot: join(root, '../glassgrain/store/graphics/shot-2-layers.png'),
+    shot: join(root, '../glassgrain/store/graphics/tr/shot-2-layers.png'),
     tag: 'Kumu elinle dök, duvardan duvara.',
     hook: 'Yukarıdan blok düşmüyor.\nKum senin elinde.',
     caption: [
