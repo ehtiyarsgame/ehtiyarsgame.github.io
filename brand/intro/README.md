@@ -5,7 +5,7 @@ sonra oyunun kendi logosu. Toplam 3,3 saniye; ekrana dokunmak atlar.
 
 | Oyun | Nasıl |
 |---|---|
-| Lifetide, Dunefall (HTML/Capacitor) | bu klasördeki `ehtiyars-brand.css` + `ehtiyars-intro.js` |
+| Lifetide, Glassgrain (HTML/Capacitor) | bu klasördeki `ehtiyars-brand.css` + `ehtiyars-intro.js` |
 | Galaxy Paws (Unity) | `Assets/_Project/Scripts/UI/StudioIntro.cs` — aynı sıra, aynı süre, motoru kendi çizer |
 
 Bu klasör **tek doğru kaynaktır**. Oyunlara kopyalanır, kopya elle düzenlenmez:

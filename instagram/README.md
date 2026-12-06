@@ -15,7 +15,7 @@ Izgarada üç satır: **her satır bir oyun** — logo, oynanış, çengel.
 ```
 Ehtiyars Game 🎮
 Bağımsız mobil oyun stüdyosu
-Galaxy Paws · Lifetide · Dunefall
+Galaxy Paws · Lifetide · Glassgrain
 Üçü de aşağıda 👇
 ```
 
@@ -24,7 +24,7 @@ Galaxy Paws · Lifetide · Dunefall
 ```
 Ehtiyars Game 🎮
 Independent mobile game studio
-Galaxy Paws · Lifetide · Dunefall
+Galaxy Paws · Lifetide · Glassgrain
 All three below 👇
 ```
 
@@ -68,14 +68,14 @@ Yakında Google Play’de.
 #indiegame #mobilegame #lifesim #simulation #indiedev #mobiloyun #türkoyun #hayatsimülasyonu #ehtiyarsgame
 ```
 
-### 3. satır — Dunefall
+### 3. satır — Glassgrain
 
-Görseller: `3-dunefall-logo.png`, `3-dunefall-shot.png`, `3-dunefall-hook.png`
+Görseller: `3-glassgrain-logo.png`, `3-glassgrain-shot.png`, `3-glassgrain-hook.png`
 
 Açıklama (ilk gönderiye tam metin, diğer ikisine kısaltılmışı):
 
 ```
-Dunefall — kumu elinle dökersin. 🏜️
+Glassgrain — kumu elinle dökersin. 🏜️
 
 Alttaki tepsiden bir cam tüp al, kutuya bas: tüp devrilir, kum parmağının altına
 akar. Parmağını gezdir, çizgi çizer gibi dök. Aynı renk duvardan duvara uzanınca
@@ -89,7 +89,7 @@ Reklamsız, internetsiz, sakin. Yakında Google Play’de.
 ## Video
 
 Hareketli içerik en iyi telefondan çekilir: oyunu aç, Android’in ekran kaydını
-başlat, 15–20 saniye oyna. Dunefall’da kumun parmağı takip etmesi, Lifetide’da
+başlat, 15–20 saniye oyna. Glassgrain’de kumun parmağı takip etmesi, Lifetide’da
 bir mini oyun, Galaxy Paws’ta bir dalga. Dikey 1080×1920 kayıt Reels için
 olduğu gibi kullanılabilir.
 

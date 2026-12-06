@@ -4,7 +4,7 @@
 //   node tools/instagram-kit.mjs
 //
 // Oyun depolarının bu deponun yanında klonlu olmasını bekler; Chrome'u
-// dunefall deposundaki puppeteer'dan alır.
+// glassgrain deposundaki puppeteer'dan alır.
 import { mkdirSync, readFileSync, existsSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join, resolve, dirname } from 'node:path';
@@ -61,13 +61,13 @@ const GAMES = [
     ].join('\n'),
   },
   {
-    id: 'dunefall', name: 'Dunefall', glow: '#8a5a2a', bg: '#120d0a',
-    icon: svg(join(root, 'brand/games/dunefall.svg')),
-    shot: join(root, '../dunefall/store/graphics/shot-2-layers.png'),
+    id: 'glassgrain', name: 'Glassgrain', glow: '#8a5a2a', bg: '#120d0a',
+    icon: svg(join(root, 'brand/games/glassgrain.svg')),
+    shot: join(root, '../glassgrain/store/graphics/shot-2-layers.png'),
     tag: 'Kumu elinle dök, duvardan duvara.',
     hook: 'Yukarıdan blok düşmüyor.\nKum senin elinde.',
     caption: [
-      'Dunefall — kumu elinle dökersin. 🏜️',
+      'Glassgrain — kumu elinle dökersin. 🏜️',
       '',
       'Alttaki tepsiden bir cam tüp al, kutuya bas: tüp devrilir, kum parmağının altına',
       'akar. Parmağını gezdir, çizgi çizer gibi dök. Aynı renk duvardan duvara uzanınca',
@@ -175,7 +175,7 @@ writeFileSync(join(OUT, 'README.md'), [
   '```',
   'Ehtiyars Game 🎮',
   'Bağımsız mobil oyun stüdyosu',
-  'Galaxy Paws · Lifetide · Dunefall',
+  'Galaxy Paws · Lifetide · Glassgrain',
   'Üçü de aşağıda 👇',
   '```',
   '',
@@ -184,7 +184,7 @@ writeFileSync(join(OUT, 'README.md'), [
   '```',
   'Ehtiyars Game 🎮',
   'Independent mobile game studio',
-  'Galaxy Paws · Lifetide · Dunefall',
+  'Galaxy Paws · Lifetide · Glassgrain',
   'All three below 👇',
   '```',
   '',
@@ -197,7 +197,7 @@ writeFileSync(join(OUT, 'README.md'), [
   '## Video',
   '',
   'Hareketli içerik en iyi telefondan çekilir: oyunu aç, Android’in ekran kaydını',
-  'başlat, 15–20 saniye oyna. Dunefall’da kumun parmağı takip etmesi, Lifetide’da',
+  'başlat, 15–20 saniye oyna. Glassgrain’de kumun parmağı takip etmesi, Lifetide’da',
   'bir mini oyun, Galaxy Paws’ta bir dalga. Dikey 1080×1920 kayıt Reels için',
   'olduğu gibi kullanılabilir.',
   '',

@@ -22,11 +22,11 @@ const SHARED = {
   'brand/ehtiyars-wordmark-dark.svg': 'brand/ehtiyars-wordmark.svg',
   'brand/games/galaxypaws.png': 'brand/games/galaxypaws.png',
   'brand/games/lifetide.png': 'brand/games/lifetide.png',
-  'brand/games/dunefall.svg': 'brand/games/dunefall.svg',
+  'brand/games/glassgrain.svg': 'brand/games/glassgrain.svg',
 };
 
 const TARGETS = [
-  { name: 'Dunefall', dir: '../dunefall/www' },
+  { name: 'Glassgrain', dir: '../glassgrain/www' },
   { name: 'Lifetide', dir: '../mylife' },
 ];
 

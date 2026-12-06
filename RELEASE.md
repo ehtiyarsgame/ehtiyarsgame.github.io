@@ -9,17 +9,17 @@ Paketler hazır ve imzalı:
 |---|---|---|---|
 | Galaxy Paws | `com.ehtiyarsgame.galaxypaws` | [pofuduk-filo → Releases → **play**](https://github.com/ehtiyarsgame/pofuduk-filo/releases/tag/play) → `PofudukFilo.aab` — 37 MB, 23.11.2026 | CI derler |
 | Lifetide | `com.ehtiyarsgame.lifetide` | [mylife → Releases → **play**](https://github.com/ehtiyarsgame/mylife/releases/tag/play) → `Lifetide-1.0.1.aab` — 13,5 MB | 1.0.1 (23) |
-| Dunefall | `com.ehtiyarsgame.dunefall` | [dunefall → Releases → **play**](https://github.com/ehtiyarsgame/dunefall/releases/tag/play) → `Dunefall-1.0.aab` — 3,8 MB | 1.0 (1) |
+| Glassgrain | `com.ehtiyarsgame.glassgrain` | [glassgrain → Releases → **play**](https://github.com/ehtiyarsgame/glassgrain/releases/tag/play) → `Glassgrain-1.0.aab` — 3,8 MB | 1.0 (1) |
 
 Üç `play` release'inin her birinde paketin yanında bir de `*-store-graphics.zip`
 duruyor: ikon 512², öne çıkan 1024×500 ve ekran görüntüleri. Böylece yükleme
 PC'nin başında olmadan da yapılabilir — telefondan release sayfasını açıp
-indirmek yeterli (Dunefall ve Galaxy Paws özel depoda, GitHub oturumu gerekir).
+indirmek yeterli (Glassgrain ve Galaxy Paws özel depoda, GitHub oturumu gerekir).
 
 Üçünün imzası da `apksigner` / `keytool` ile anahtarın parmak iziyle
 karşılaştırılıp doğrulandı (parmak izleri `keystore/README.md`'de).
 
-Telefonda elle denemek için `.apk` dosyaları: Lifetide ve Dunefall yukarıdaki
+Telefonda elle denemek için `.apk` dosyaları: Lifetide ve Glassgrain yukarıdaki
 klasörlerde, Galaxy Paws'ınki [**apk** release'inde](https://github.com/ehtiyarsgame/pofuduk-filo/releases/tag/apk)
 (o APK hata ayıklama imzalıdır — yalnızca elle kurmak için, Play'e gitmez).
 
@@ -29,7 +29,7 @@ klasörlerde, Galaxy Paws'ınki [**apk** release'inde](https://github.com/ehtiya
 
 `EhtiyarsGame/keystore/` klasöründeki `ehtiyars-upload.jks` ve `.password`
 şifre yöneticine ve harici bir diske gitsin. **Bu anahtar giderse Lifetide ve
-Dunefall'a bir daha güncelleme yayınlayamazsın.** Galaxy Paws'ın anahtarı ayrı
+Glassgrain'e bir daha güncelleme yayınlayamazsın.** Galaxy Paws'ın anahtarı ayrı
 ve `pofuduk-filo` deposunda secret olarak duruyor; onun da bir kopyası sende olsun.
 
 ---
@@ -38,9 +38,9 @@ ve `pofuduk-filo` deposunda secret olarak duruyor; onun da bir kopyası sende ol
 
 **Tüm uygulamalar → Uygulama oluştur.**
 
-| Alan | Galaxy Paws | Lifetide | Dunefall |
+| Alan | Galaxy Paws | Lifetide | Glassgrain |
 |---|---|---|---|
-| Uygulama adı | Galaxy Paws | Lifetide: Play Your Life | Dunefall — Sand by Hand |
+| Uygulama adı | Galaxy Paws | Lifetide: Play Your Life | Glassgrain: Pour Sand by Hand |
 | Varsayılan dil | English (United States) | English (United States) | English (United States) |
 | Uygulama mı oyun mu | Oyun | Oyun | Oyun |
 | Ücretsiz mi ücretli mi | Ücretsiz | Ücretsiz | Ücretsiz |
@@ -57,7 +57,7 @@ Metinler hazır:
 |---|---|
 | Galaxy Paws | `pofuduk-filo/docs/store/listing.md` |
 | Lifetide | `mylife/store/listing.md` |
-| Dunefall | `dunefall/store/listing.md` |
+| Glassgrain | `glassgrain/store/listing.md` |
 
 Görseller:
 
@@ -65,13 +65,13 @@ Görseller:
 |---|---|---|---|
 | Galaxy Paws | `docs/store/graphics/icon-512.png` | `feature-1024x500.png` | `shot-1..6` |
 | Lifetide | `store/icon-512.png` | `feature-1024x500-en.png` / `-tr.png` | `store/screenshots/en`, `/tr` |
-| Dunefall | `store/graphics/icon-512.png` | `feature-1024x500.png` | `shot-1..4` |
+| Glassgrain | `store/graphics/icon-512.png` | `feature-1024x500-en.png` / `-tr.png` | `shot-1..4` |
 
 Gizlilik politikası adresleri (hepsi yayında, 404 vermez):
 
 - https://ehtiyarsgame.github.io/privacy/ — Galaxy Paws
 - https://ehtiyarsgame.github.io/lifetide/privacy.html — Lifetide
-- https://ehtiyarsgame.github.io/dunefall/privacy.html — Dunefall
+- https://ehtiyarsgame.github.io/glassgrain/privacy.html — Glassgrain
 
 Web sitesi: https://ehtiyarsgame.github.io · E-posta: ehtiyarsgame@gmail.com
 
@@ -82,7 +82,7 @@ Web sitesi: https://ehtiyarsgame.github.io · E-posta: ehtiyarsgame@gmail.com
 Her oyunun `listing.md` dosyasındaki **"Play Console yanıtları"** bölümü bu
 formların cevabıdır. Özet:
 
-| Soru | Galaxy Paws | Lifetide | Dunefall |
+| Soru | Galaxy Paws | Lifetide | Glassgrain |
 |---|---|---|---|
 | Reklam var mı | **Evet** (AdMob) | **Evet** (AdMob) | **Hayır** |
 | Uygulama içi satın alma | Hayır | Hayır | Hayır |
@@ -116,7 +116,7 @@ uygulamayı mağazadan indirebilir.
 - Açılışta amblem → oyun logosu → oyun geliyor mu, üçünde de aynı mı?
 - Menüdeki "Diğer oyunlarımız" satırı doğru oyunlara gidiyor mu?
   (Galaxy Paws'ta Ayarlar'ın dibindeki stüdyo satırı siteyi açıyor mu?)
-- Dunefall'da kum parmağı takip ediyor mu, tüp yarıda bırakılabiliyor mu?
+- Glassgrain'de kum parmağı takip ediyor mu, tüp yarıda bırakılabiliyor mu?
 
 ---
 
@@ -151,5 +151,5 @@ Yayına girdiği gün:
 - [ ] Play Console'da üç uygulamanın oluşturulması ve formların doldurulması
 - [ ] Kapalı test için 12 kişi
 - [ ] Instagram hesabının açılması (telefon doğrulaması gerekiyor)
-- [ ] Dunefall için reklam kararı — şimdilik reklamsız; tutunma ölçüldükten sonra
-      `dunefall/README.md`'deki reklam politikasına göre AdMob açılabilir
+- [ ] Glassgrain için reklam kararı — şimdilik reklamsız; tutunma ölçüldükten sonra
+      `glassgrain/README.md`'deki reklam politikasına göre AdMob açılabilir
